@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Remote Desktop Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="page-header">
+        <nav>
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <h1>ITOS220-T: Operating Systems</h1>
+                    </a>
+                </div>
+
+                <div class="nav-wrapper">
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <ul class="nav-menu">
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">Installations</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="windows-95.html">Windows 95</a></li>
+                                <li><a href="windows-98.html">Windows 98</a></li>
+                                <li><a href="windows-nt.html">Windows NT</a></li>                                
+                                <li><a href="windows-2000.html">Windows 2000</a></li>
+                                <li><a href="windows-me.html">Windows ME</a></li>
+                                <li><a href="windows-xp.html">Windows XP</a></li>
+                                <li><a href="windows-server-2003.html">Windows Server 2003</a></li>
+                                <li><a href="windows-vista.html">Windows Vista</a></li>
+                                <li><a href="windows-server-2008.html">Windows Server 2008</a></li>
+                                <li><a href="windows-7.html">Windows 7</a></li>
+                                <li><a href="windows-8.html">Windows 8</a></li>
+                                <li><a href="windows-server-2012.html">Windows Server 2012</a></li>
+                                <li><a href="windows-10.html">Windows 10</a></li>
+                                <li><a href="windows-11.html">Windows 11</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">Activities</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="active-directory.html">Active Directory Domain Services</a></li>
+                                <li><a href="adding-users.html">Active Directory (Add Users)</a></li>
+                                <li><a href="dhcp-role-domain.html">DHCP Role and Domain</a></li>
+                                <li><a href="file-server.html">File Services</a></li>
+                                <li><a href="raid-installations.html">RAID Installations</a></li>
+                                <li><a href="web-server.html">Web Server</a></li>
+                                <li><a href="group-policy.html">Group Policy Management</a></li>
+                                <li><a href="wds.html">Windows Deployment</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">Case Study</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="cs-dc.html">Domain Controller</a></li>
+                                <li><a href="adding-users.html">Adding Users</a></li>
+                                <li><a href="dhcp-role-domain.html">DHCP Server</a></li>
+                                <li><a href="file-server.html">File Sharing</a></li>
+                                <li><a href="raid-installations.html">RAID</a></li>
+                                <li><a href="remote.html">Remote Desktop</a></li>
+                                <li><a href="web-server.html">Web Server</a></li>
+                                <li><a href="group-policy.html">Group Policies</a></li>
+                                <li><a href="wds.html">Windows Deployment</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="page-header-title">
+            <h1>Remote Desktop Services</h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="os-page">
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/embed/gV_Ao7OpCCI" frameborder="0" allowfullscreen></iframe>
+            </div>
+
+            <h2 class="toggle-heading">
+                Remote Desktop Services
+            </h2>
+            
+            <div class="description-content">
+                <p>Remote Desktop Services (RDS) is a Windows Server role that enables users to access applications, data, and virtual desktops running on a remote server. It allows multiple users to connect simultaneously to a server, each with their own session, reducing the need for powerful client hardware. RDS includes features like RemoteApp for delivering applications, Virtual Desktop Infrastructure (VDI) for hosting desktop environments, and Remote Desktop Gateway for secure internet access. This technology supports remote work scenarios, centralized application management, and efficient resource utilization across the organization.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; OS Installations by John Manuel O. Tianzon, BSIT-S-2A 2026</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            const scrollPosition = window.scrollY;
+            const fadeComplete = 200;
+            const fadeProgress = Math.min(scrollPosition / fadeComplete, 1);
+
+            if (scrollPosition > 0) {
+                header.classList.add('fading');
+                header.style.setProperty('--fade-progress', fadeProgress);
+            } else {
+                header.classList.remove('fading');
+                header.style.setProperty('--fade-progress', 0);
+            }
+        });
+    </script>
+</body>
+</html>
+
